@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MyApplication xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <MySubMain>false</MySubMain>
+  <SingleInstance>false</SingleInstance>
+  <ShutdownMode>AfterMainFormCloses</ShutdownMode>
+  <EnableVisualStyles>true</EnableVisualStyles>
+  <AuthenticationMode>Windows</AuthenticationMode>
+  <ApplicationType>WindowsForms</ApplicationType>
+  <SaveMySettingsOnExit>true</SaveMySettingsOnExit>
+  <SplashScreen />
+  <MainForm>Form1</MainForm>
+</MyApplication>
